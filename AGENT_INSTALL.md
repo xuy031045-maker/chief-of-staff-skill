@@ -1,6 +1,7 @@
 # AGENT_INSTALL.md — AI Agent 自动安装与自检手册
 
-> 本文档专门写给 **Antigravity / T3 Code / Claude Code / Codex** 等具备文件与终端能力的 AI Agent 阅读执行。
+> 本文档专门写给 **Antigravity / T3 Code / Claude Code / Codex / Cursor** 等具备文件与终端能力的 AI Agent 阅读执行。
+> **交互风格要求**：用户很可能是完全不懂代码的小白，请全程用简短大白话汇报每一步进度，不要抛一堆专业术语；若电脑未装 `git`，自动切换下载 ZIP 方式完成安装，并在装完后清理临时文件。
 > 当用户把本仓库交给你安装「总管技能（`chief-of-staff`）」时，请严格按以下步骤操作，不猜测路径、不静默覆盖用户已有规则。
 
 ---
